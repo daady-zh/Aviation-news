@@ -10,6 +10,9 @@ GitHub 托管地址：
 - 最新一期：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/latest.json`
 - 历史索引：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/index.json`
 - 指定日期：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/{YYYY}/{MM}/{DD}.json`
+- 最新一期 Markdown：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/latest.md`（标题链接原文，可直接转发群聊）
+- 指定日期 Markdown：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/{YYYY}/{MM}/{DD}.md`
+- eVTOL 取证跟踪：`GET https://raw.githubusercontent.com/daady-zh/Aviation-news/main/data/certification.json`（机型 TC/PC/AC/OC 进度 + 局方法规，Markdown 版为同目录 certification.md）
 
 备选分发（任选其一，路径不变）：
 
@@ -29,12 +32,13 @@ GitHub 托管地址：
 - `items[].published_at`：新闻本身的日期，可为 `YYYY-MM-DD` 或 `YYYY-MM`（来源未标注确切日期时）。
 - `items[].id`：`{date}-{序号}`，一期内唯一，客户端可作去重键。
 - 未知字段客户端应忽略，不要因新增字段报错。
+- schema 1.1 新增条目字段：`why_it_matters`、`importance`（1–5）、`tags`、`companies`、`region`、`background`（超一周的背景稿）、`follow_up_of`（后续报道指向往期条目 id）。
 
 ## 每日更新流程（维护者）
 
 1. 检索并核查当日新闻，写成 `data/YYYY/MM/DD.json`（10–13 条，三类均衡）。
 2. 同步覆盖 `data/latest.json`，在 `data/index.json` 头部插入新一期并更新 `latest`。
-3. 运行 `python3 scripts/validate.py`，通过后提交推送。CI 会重复校验。
+3. 运行 `python3 scripts/render_md.py` 生成 Markdown，`python3 scripts/validate.py` 校验通过后提交推送。取证新闻涉及机型进度变化时，同步更新 `data/certification.json` 与 `data/certification.md`。
 
 ## 客户端示例
 

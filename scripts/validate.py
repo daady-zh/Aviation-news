@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate issue JSON files against the schema 1.0 contract (stdlib only)."""
+"""Validate issue JSON files against the schema 1.x contract (stdlib only)."""
 import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CATS = {"china_aviation", "low_altitude", "global_evtol"}
@@ -32,6 +32,12 @@ def check_issue(path):
         if it.get("id") in seen:
             errors.append(f"{path}: duplicate id {it.get('id')}")
         seen.add(it.get("id"))
+        imp = it.get("importance")
+        if imp is not None and not (isinstance(imp, int) and 1 <= imp <= 5):
+            errors.append(f"{path}: bad importance {imp} in {it.get('id')}")
+        for k in ("tags", "companies"):
+            if k in it and not isinstance(it[k], list):
+                errors.append(f"{path}: {k} must be a list in {it.get('id')}")
     return d
 issues = sorted((ROOT / "data").glob("*/*/*.json"))
 latest = None
