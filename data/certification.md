@@ -1,17 +1,18 @@
-# eVTOL 取证进度跟踪（更新于 2026-12-29）
+# eVTOL 取证进度跟踪（更新于 2026-12-31）
 
 > 状态以局方/公司公开信息为准；企业目标年份不等于局方承诺。TC=型号合格证，PC=生产许可证，AC=单机适航证，OC=运营合格证，DOA=设计组织批准，TIA=型号检查核准书。
 
 ## 机型进度
 
 ### 亿航智能 EH216-S · 无人驾驶载人 · CAAC
-**状态**：四证齐全，商业运营中（空中游览等限定场景）
+**状态**：四证齐全，商业运营中（空中游览等限定场景）；2026-12-30 斯里兰卡运营实体获境外首张 eVTOL 运营合格证
 - 2023-10-13 取得型号合格证 TC
 - 2023-12-28 取得标准适航证 AC
 - 2024-04-07 取得生产许可证 PC
 - 2025-03-28 运营主体取得全国首批载人类 OC
+- 2026-12-30 斯里兰卡运营实体 EHANG LANKA 获斯里兰卡民航局航空运营人证书（AOC/OC），为中国境外首张 eVTOL 运营合格证
 - 下一关口：运营场景与区域扩围、交付放量
-<sub>来源：[华龙网/亿航智能](https://www.cqnews.net/1/detail/1355809010842349568/web/content_1355809010842349568.html)</sub>
+<sub>来源：[亿航智能/GlobeNewswire](https://globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html)</sub>
 
 ### 峰飞航空 V2000CG 凯瑞鸥 · 无人驾驶载物（吨级） · CAAC
 **状态**：适航三证齐全，已交付；2026-06 获印尼型号认可证
