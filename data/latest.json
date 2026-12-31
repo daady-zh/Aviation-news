@@ -1,309 +1,330 @@
 {
-  "schema_version": "1.1",
-  "date": "2026-12-29",
-  "title": "航空低空每日简报",
-  "tip": "国内航空短线受淡季与油价预期压制、元旦需求却热；低空政策“一放一收”——湖南、珠海加码扶持，北京全域严管；全球eVTOL仍卡在取证关，迪拜试飞与设计批准都还不是付费载客。",
+  "date": "2026-12-31",
   "items": [
     {
-      "id": "2026-12-29-01",
+      "background": false,
       "category": "china_aviation",
       "category_label": "国内航空板块",
-      "title": "航空机场板块领跌A股",
-      "summary": "12月29日A股三大指数小幅收涨，航空机场为跌幅最大行业，南方航空跌3.77%、中国东航跌3.70%、吉祥航空跌3.08%；报道提到油价预期波动，以及12月三大航同比减班超6%、淡季业绩承压。",
-      "published_at": "2026-12-29",
-      "source_name": "财华社",
-      "source_url": "https://www.finet.hk/newscenter/news_content/6b3369d6230829802b58ab68",
-      "why_it_matters": "板块领跌叠加减班，说明淡季下航司定价权仍弱，油价预期是短线最大变量。",
-      "importance": 4,
-      "tags": [
-        "A股",
-        "航空机场板块",
-        "油价"
+      "companies": [
+        "航班管家DAST"
       ],
+      "follow_up_of": null,
+      "id": "2026-12-31-01",
+      "importance": 5,
+      "published_at": "2026-12-30",
+      "region": "中国",
+      "source_name": "华经情报网",
+      "source_url": "https://www.huaon.com/channel/economy/1196052.html",
+      "summary": "航班管家DAST报告预计，2026年我国民航完成旅客运输7.72亿人次，同比增长0.2%；国内航线客运量6.90亿人次、同比下降0.1%，国际航线8225万人次、同比增长3.2%。报告称全年平均客座率86.1%，同比提升1个百分点，航司在高油价下主动少飞。",
+      "tags": [
+        "民航客运量",
+        "客座率",
+        "航油价格"
+      ],
+      "title": "2026年民航旅客量预计7.72亿人次，同比仅增0.2%",
+      "why_it_matters": "全年量价与客座率决定航司盈利修复的上限。"
+    },
+    {
+      "background": false,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
       "companies": [
         "南方航空",
-        "中国东航",
-        "吉祥航空"
+        "广州白云国际机场"
       ],
-      "region": "中国",
-      "background": false,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-04",
-      "category": "china_aviation",
-      "category_label": "国内航空板块",
-      "title": "民航局优化国内航线航班评审，治“内卷”",
-      "summary": "《国内航线航班评审优化措施》将自2026/2027年冬春航季起实施，用承运人数量、客座率、旅客量等指标对供需失衡航段精准调控，支持主枢纽与主基地公司组网，引导运力向二三线市场配置。",
-      "published_at": "2026-12",
-      "source_name": "中国民航局",
-      "source_url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2026/art_912842069.html",
-      "why_it_matters": "评审规则直接影响航司运力投放与票价竞争格局，是治内卷的政策抓手。",
+      "follow_up_of": null,
+      "id": "2026-12-31-02",
       "importance": 4,
+      "published_at": "2026-12-30",
+      "region": "广东广州",
+      "source_name": "民航资讯",
+      "source_url": "http://aviation.org.cn/posts/c919-baiyun-airport-90-million-passengers-2026-12-30-46c8ba8b30/",
+      "summary": "12月29日，南航C919“大美湾区号”执飞CZ3112由北京大兴抵达广州白云，机上产生该机场2026年第9000万名旅客。白云机场年旅客吞吐量首次突破9000万人次，2025年10月T3航站楼与第五跑道投运后形成五跑道、三航站楼格局。",
       "tags": [
-        "民航局",
-        "航线评审",
-        "反内卷"
-      ],
-      "companies": [],
-      "region": "中国",
-      "background": true,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-02",
-      "category": "china_aviation",
-      "category_label": "国内航空板块",
-      "title": "元旦假期国内机票预订超208万张",
-      "summary": "航旅纵横数据：截至12月22日，2027年元旦假期国内航线机票预订量超208万张，出境超36万张、同比约+15%，入境超32万张、同比约+7%；12月31日国内出发预订量环比增长超50%。",
-      "published_at": "2026-12-28",
-      "source_name": "新华网",
-      "source_url": "https://www.news.cn/travel/20261228/b19d6e48daf346768f9413dad86c3f95/c.html",
-      "why_it_matters": "假期预订数据是验证出行需求韧性的先行指标，支撑航司与机场的旺季定价。",
-      "importance": 3,
-      "tags": [
-        "机票预订",
-        "元旦假期",
-        "出行需求"
-      ],
-      "companies": [
-        "航旅纵横"
-      ],
-      "region": "中国",
-      "background": false,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-03",
-      "category": "china_aviation",
-      "category_label": "国内航空板块",
-      "title": "空地互联版C919首航上海—澳门",
-      "summary": "全球首架具备空地互联功能的C919（B-65CS）12月19日执飞上海浦东至澳门，首航空中Wi-Fi使用率超80%；机载相控阵卫星通信系统由东航联合中国商飞、中国电科、中国卫通研制，12月11日交付、12月16日首飞。",
-      "published_at": "2026-12-19",
-      "source_name": "上海市长宁区人民政府",
-      "source_url": "https://www.shcn.gov.cn/col3991/20261222/1322238.html",
-      "why_it_matters": "空地互联是国产大飞机差异化服务与机载通信产业链的落地验证。",
-      "importance": 3,
-      "tags": [
+        "白云机场",
         "C919",
-        "空地互联",
-        "机载Wi-Fi"
+        "旅客吞吐量"
       ],
+      "title": "C919航班见证白云机场年客流首破9000万人次",
+      "why_it_matters": "枢纽容量与C919投放共同验证国内航空需求韧性。"
+    },
+    {
+      "background": false,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
       "companies": [
+        "摩根士丹利",
+        "中国国航",
         "中国东航",
-        "中国商飞",
-        "中国电科",
-        "中国卫通"
+        "南方航空",
+        "国泰航空"
       ],
+      "follow_up_of": null,
+      "id": "2026-12-31-03",
+      "importance": 3,
+      "published_at": "2026-12-28",
       "region": "中国",
+      "source_name": "智通财经",
+      "source_url": "https://news.futunn.com/hk/post/1008430374/morgan-stanley-focus-on-airlines-ability-to-pass-through-fuel?level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1008430374%22%7D",
+      "summary": "摩根士丹利研报称，截至12月27日一周，中国国内航班量同比下降8%，国内机票平均价格同比上升8%、按周下跌2%。该行关注航司转嫁燃油成本上升的能力，并称即将到来的假期旺季是国内需求的下一个关键考验。",
+      "tags": [
+        "机票价格",
+        "燃油成本",
+        "航班量"
+      ],
+      "title": "大摩：国内机票均价同比升8%，航司燃油成本转嫁受关注",
+      "why_it_matters": "票价与燃油成本传导直接影响航司淡季盈利。"
+    },
+    {
       "background": false,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-07",
-      "category": "low_altitude",
-      "category_label": "低空经济",
-      "title": "北京无人机新规施行：全域禁飞、禁存、禁带入",
-      "summary": "新修订《北京市无人驾驶航空器管理规定》11月15日起施行，全市为管制空域，禁止飞行、持有存放、运输携带及向在京单位个人销售出租无人机及核心部件，特殊保障场景经评估清单化管理。",
-      "published_at": "2026-11-15",
-      "source_name": "新浪新闻",
-      "source_url": "https://k.sina.cn/article_5583948100_14cd4494400102i156.html?from=news",
-      "why_it_matters": "首都全域严管与地方扶持形成对照，提示低空政策的区域分化与合规风险。",
-      "importance": 4,
-      "tags": [
-        "北京",
-        "无人机管理",
-        "空域管制"
-      ],
-      "companies": [],
-      "region": "北京",
-      "background": true,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-05",
-      "category": "low_altitude",
-      "category_label": "低空经济",
-      "title": "70个城市将加密布设低空气象设施",
-      "summary": "中国气象局发布《关于发展低空气象基础设施的指导意见》：到2030年基本建成适配低空经济的气象基础设施体系，70个城市围绕起降场、公共航路等加密观测；目前低空经济气象产品已服务870条低空航线。",
-      "published_at": "2026-11-26",
-      "source_name": "新华社",
-      "source_url": "https://sd.ifeng.com/c/8yMxhuauVMI",
-      "why_it_matters": "低空气象是低空航线常态化运营的基础设施短板，70城加密意味着配套投资开始落地。",
-      "importance": 3,
-      "tags": [
-        "低空气象",
-        "基础设施",
-        "政策"
-      ],
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
       "companies": [
-        "中国气象局"
+        "国盛证券",
+        "南方航空",
+        "中国国航",
+        "吉祥航空",
+        "中国东航"
       ],
-      "region": "中国",
-      "background": true,
-      "follow_up_of": null
-    },
-    {
-      "id": "2026-12-29-06",
-      "category": "low_altitude",
-      "category_label": "低空经济",
-      "title": "湖南“十五五”低空规划：2030年规模力争超600亿元",
-      "summary": "规划提出低空公共航路500公里以上、重要起降设施82个、年飞行总量700万小时，并把实名登记率100%、载人飞行亡人事故率不超7次/百万小时设为约束性指标。",
-      "published_at": "2026-11-25",
-      "source_name": "华声在线",
-      "source_url": "https://hunan.voc.com.cn/news/202611/34341748.html",
-      "why_it_matters": "省级规划给出量化目标与安全约束指标，是地方低空投资与招标的风向标。",
+      "follow_up_of": "2026-12-30-01",
+      "id": "2026-12-31-04",
       "importance": 3,
+      "published_at": "2026-12-29",
+      "region": "中国",
+      "source_name": "富途资讯",
+      "source_url": "https://news.futunn.com/en/post/1008440242/guosheng-securities-air-freight-rate-index-maintained-strong-growth-in?level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1008440242%22%7D",
+      "summary": "国盛证券称，11月沪深上市航司ASK同比下降2.5%、RPK同比下降1.2%，客座率同比提升1.1个百分点。国际航线方面，南航、国航、吉祥、东航ASK同比分别增长10.4%、8.9%、6.6%和3.3%。",
       "tags": [
-        "湖南",
-        "十五五规划",
-        "低空经济"
+        "上市航司",
+        "客座率",
+        "国际航线"
       ],
-      "companies": [],
-      "region": "湖南",
-      "background": true,
-      "follow_up_of": null
+      "title": "国盛证券：11月上市航司运力收缩，国际线增投",
+      "why_it_matters": "运力投向国际线将改变航司收入结构与竞争格局。"
     },
     {
-      "id": "2026-12-29-08",
+      "background": true,
       "category": "low_altitude",
       "category_label": "低空经济",
-      "title": "珠海万山出台海岛低空扶持：货运与eVTOL通勤航线有奖励",
-      "summary": "修订版措施支持陆岛/岛际无人物流航线（常态化运营奖励5万–10万元/条）和eVTOL海岛通勤航线，试飞补贴为实际费用30%、单企年上限100万元；本版有效期至2026年12月31日。",
-      "published_at": "2026-12-11",
-      "source_name": "珠海万山海洋开发试验区管委会",
-      "source_url": "https://www.zhuhaiwanshan.gov.cn/zfzwgk/gfxwj/content/post_3966702.html",
-      "why_it_matters": "海岛场景是eVTOL与无人物流最先跑通商业闭环的场景之一，补贴细则可复制。",
-      "importance": 2,
-      "tags": [
-        "珠海",
-        "海岛物流",
-        "补贴政策"
+      "companies": [
+        "交通运输部"
       ],
-      "companies": [],
-      "region": "广东珠海",
-      "background": true,
-      "follow_up_of": null
+      "follow_up_of": null,
+      "id": "2026-12-31-05",
+      "importance": 5,
+      "published_at": "2026-12",
+      "region": "中国",
+      "source_name": "xfxbuild.site",
+      "source_url": "https://xfxbuild.site/en/articles/china-airworthiness-deadline",
+      "summary": "行业梳理称，自2026年11月27日起，基于安全评估签发的特殊适航证书到期后不再受理，交通运输部21号、22号令将于2027年1月1日施行。相关评论称，政府与企业招标正强化“无证不得投标”，适航证由加分项变为入场门槛。",
+      "tags": [
+        "无人机适航",
+        "招标门槛",
+        "法规施行"
+      ],
+      "title": "无人机适航门槛趋硬：特殊适航证到期后不再受理",
+      "why_it_matters": "取证将直接决定无人机企业能否参与政企招标。"
     },
     {
-      "id": "2026-12-29-09",
-      "category": "global_evtol",
-      "category_label": "全球 eVTOL",
-      "title": "Joby在迪拜完成两座起降场间载人试飞",
-      "summary": "Joby S4于12月14日在迪拜国际机场与迪拜码头两座垂直起降场之间完成约10分钟载人试飞；付费载客仍待阿联酋与美国监管批准，公司未给确切日期，市场预期2027年。",
+      "background": false,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [
+        "四川省发展和改革委员会",
+        "甘孜州人民政府"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-31-06",
+      "importance": 3,
+      "published_at": "2026-12-29",
+      "region": "四川甘孜",
+      "source_name": "腾讯新闻",
+      "source_url": "https://news.qq.com/rain/a/20261229A0J2B700",
+      "summary": "12月29日，甘孜州高高原低空经济示范应用场景在海拔4238米的康定机场启动，集中发布地质灾害监测、森林草原防灭火、国省干线交通治理、低空物流配送等应用场景，并展示高高原低空航空器、执行应急物资调运。甘孜提出先载货后载人、先应急民生后文旅消费，推动首批示范场景常态化运行。",
+      "tags": [
+        "高高原低空",
+        "示范场景",
+        "应急物流"
+      ],
+      "title": "四川甘孜发布首批高高原低空示范场景",
+      "why_it_matters": "高原场景验证将拓展低空航空器的适用边界与应急价值。"
+    },
+    {
+      "background": true,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [
+        "速腾低空科技"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-31-07",
+      "importance": 3,
+      "published_at": "2026-12-16",
+      "region": "广东深圳",
+      "source_name": "深圳新闻网",
+      "source_url": "https://www.sznews.com/news/content/2026-12/16/content_32236803.htm",
+      "summary": "深圳新闻网12月16日报道，福田区已有179条低空航线、134个低空起降点和31个直升机平台，并规划以“深湾未来交通港”为核心的都市型低空飞行试验区。今年7月，华强北5条120米以下低空物流配送航线获批并开展常态化配送。",
+      "tags": [
+        "低空航线",
+        "起降点",
+        "物流配送"
+      ],
+      "title": "深圳福田已布局179条低空航线、134个起降点",
+      "why_it_matters": "航线与起降点密度是城市低空运营落地的基础。"
+    },
+    {
+      "background": true,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [
+        "零重力飞机工业",
+        "海南全空间智能科技",
+        "北京华龙商务航空",
+        "新疆云途航空服务",
+        "星际威航",
+        "四川省低空经济产业发展有限公司"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-31-08",
+      "importance": 3,
       "published_at": "2026-12-14",
-      "source_name": "Personal Aero",
-      "source_url": "https://personalaero.com/news/evtol-news-december-2026",
-      "why_it_matters": "起降场间载人试飞是商业运营前的关键集成验证，但离付费载客仍差取证。",
-      "importance": 5,
+      "region": "中国",
+      "source_name": "同花顺",
+      "source_url": "https://news.10jqka.com.cn/20261214/c682836311.shtml",
+      "summary": "零重力飞机工业在第十六届中国航展期间完成5场签约，与海南、北京、新疆、浙江、四川五家客户累计签订114架新能源航空器采购及意向订单。合作覆盖海岛观光、商务出行与文旅营地、低空旅游、通航机队绿色升级和水域低空场景，意向部分尚非确定交付。",
       "tags": [
-        "Joby",
-        "试飞",
-        "取证",
-        "迪拜"
+        "低空订单",
+        "应用场景",
+        "意向订单"
       ],
-      "companies": [
-        "Joby Aviation"
-      ],
-      "region": "阿联酋",
-      "background": false,
-      "follow_up_of": null
+      "title": "零重力航展签约114架采购及意向订单，覆盖五类场景",
+      "why_it_matters": "订单场景分散度可观察低空商业化真实需求。"
     },
     {
-      "id": "2026-12-29-13",
+      "background": false,
       "category": "global_evtol",
       "category_label": "全球 eVTOL",
-      "title": "亿航三季度仅交付3架，营收同比降85%",
-      "summary": "亿航智能Q3收入1507.5万元、同比降85.1%，仅交付3架EH216系列（上年同期46架），称因国内载人商业运营监管节奏主动暂缓部分签约与交付；同日披露境内运营主体拟引入11.7亿元增资。",
-      "published_at": "2026-12-15",
-      "source_name": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysw1264876.shtml",
-      "why_it_matters": "四证齐全后交付反而收缩，说明运营节奏与监管放量才是当前瓶颈。",
-      "importance": 5,
-      "tags": [
-        "亿航",
-        "财报",
-        "交付",
-        "OC"
-      ],
       "companies": [
         "亿航智能"
       ],
-      "region": "中国",
-      "background": false,
-      "follow_up_of": null
+      "follow_up_of": null,
+      "id": "2026-12-31-09",
+      "importance": 5,
+      "published_at": "2026-12-30",
+      "region": "斯里兰卡",
+      "source_name": "GlobeNewswire",
+      "source_url": "https://globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html",
+      "summary": "亿航智能12月30日宣布，其斯里兰卡运营实体EHANG LANKA获斯里兰卡民航局颁发的航空运营人证书（AOC/OC），成为中国境外首个获批开展商业eVTOL运营的运营人。证书授权其在斯里兰卡使用EH216-S开展包括载客运输、航线运营和培训在内的商业运营；这是其全球快速通道计划自8月落地当地后四个多月取得的运营授权。",
+      "tags": [
+        "亿航智能",
+        "运营合格证OC",
+        "EH216-S",
+        "斯里兰卡"
+      ],
+      "title": "亿航在斯里兰卡取得中国境外首张eVTOL运营合格证",
+      "why_it_matters": "境外运营授权验证了中国eVTOL取证成果的可复制性。"
     },
     {
-      "id": "2026-12-29-10",
+      "background": false,
       "category": "global_evtol",
       "category_label": "全球 eVTOL",
-      "title": "Archer获阿联酋首个eVTOL设计组织批准",
-      "summary": "阿联酋民航总局12月1日向Archer颁发设计组织批准（DOA），12月10日宣布；这是对企业设计与合规体系的认可，不是Midnight的型号合格证，也不允许载客。",
-      "published_at": "2026-12-10",
-      "source_name": "BrightVolt",
-      "source_url": "https://brightvolt.net/dubai-air-taxi-no-tickets/",
-      "why_it_matters": "DOA是组织资质而非机型取证，区分证书类型能避免高估商业化进度。",
-      "importance": 3,
-      "tags": [
-        "Archer",
-        "DOA",
-        "取证",
-        "阿联酋"
-      ],
       "companies": [
+        "Joby Aviation",
         "Archer Aviation"
       ],
-      "region": "阿联酋",
-      "background": false,
-      "follow_up_of": null
+      "follow_up_of": "2026-12-30-08",
+      "id": "2026-12-31-10",
+      "importance": 4,
+      "published_at": "2026-12-29",
+      "region": "美国",
+      "source_name": "Holstein Aviation",
+      "source_url": "https://holsteinaviation.com/2026/12/29/what-is-an-evtol-where-certification-and-deliveries-stand-heading-into-2027/",
+      "summary": "Holstein Aviation12月29日梳理称，美国尚无eVTOL取得FAA型号合格证TC；Joby处于FAA取证第五阶段，Archer Midnight处于第四阶段。报道还称Joby在11月有17架飞机在产，迪拜目标于2027年开展商业服务。",
+      "tags": [
+        "FAA取证",
+        "Joby",
+        "Archer"
+      ],
+      "title": "迈向2027年：美国eVTOL仍无FAA型号合格证",
+      "why_it_matters": "FAA取证节奏决定美国空中出租车商业化时间表。"
     },
     {
-      "id": "2026-12-29-11",
+      "background": true,
       "category": "global_evtol",
       "category_label": "全球 eVTOL",
-      "title": "Archer与大韩航空扩大独家合作至自主与无人系统",
-      "summary": "双方在K-DEX 2026签署独家协议，合作从Midnight扩展到Halo自主飞行器与Insitu无人机技术；未披露金额与数量，此前合作含大韩航空潜在采购至多100架Midnight。",
-      "published_at": "2026-12-14",
-      "source_name": "韩联社",
-      "source_url": "https://en.yna.co.kr/view/AEN20261215000400315",
-      "why_it_matters": "航司合作从载人eVTOL扩展到自主与无人系统，显示主机厂在拓宽收入面。",
-      "importance": 2,
-      "tags": [
-        "Archer",
-        "大韩航空",
-        "合作"
-      ],
       "companies": [
+        "小鹏汇天"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-31-11",
+      "importance": 4,
+      "published_at": "2026-12-01",
+      "region": "中国",
+      "source_name": "新浪新闻",
+      "source_url": "https://www.sina.cn/news/detail/5371350098905695.html",
+      "summary": "新浪新闻12月1日报道，小鹏汇天有人驾驶eVTOL“陆地航母”已完成69项符合性测试和试飞验证并全部通过，型号合格证TC取证进入最后一环。报道未称TC已经颁发，后续仍需局方最终审定，不能等同于已获证载客运营。",
+      "tags": [
+        "小鹏汇天",
+        "型号合格证TC",
+        "符合性验证"
+      ],
+      "title": "小鹏汇天陆地航母完成69项符合性测试，TC取证进入最后一环",
+      "why_it_matters": "该机型TC进展是国内有人驾驶eVTOL取证风向标。"
+    },
+    {
+      "background": false,
+      "category": "global_evtol",
+      "category_label": "全球 eVTOL",
+      "companies": [
+        "Joby Aviation",
         "Archer Aviation",
-        "大韩航空"
+        "Beta Technologies",
+        "亿航智能"
       ],
-      "region": "韩国",
-      "background": false,
-      "follow_up_of": null
+      "follow_up_of": null,
+      "id": "2026-12-31-12",
+      "importance": 3,
+      "published_at": "2026-12-25",
+      "region": "美国",
+      "source_name": "ACMI World",
+      "source_url": "https://www.acmiworld.com/evtol-certification-explained-where-air-taxis-stand/",
+      "summary": "ACMI World12月25日指南称，2026年末FAA尚未向eVTOL空中出租车颁发型号合格证TC，FAA已于3月9日选定8个eIPP项目。指南并称，早期先进空中交通飞行将尽可能使用直升机场等现有基础设施。",
+      "tags": [
+        "适航取证",
+        "eIPP",
+        "基础设施"
+      ],
+      "title": "eVTOL取证解析：FAA八个eIPP项目已选定，TC仍为零",
+      "why_it_matters": "试点飞行与正式取证的区别影响行业预期管理。"
     },
     {
-      "id": "2026-12-29-12",
+      "background": true,
       "category": "global_evtol",
       "category_label": "全球 eVTOL",
-      "title": "Vertical与ITA航空签MoU，探索意大利电动空中出行",
-      "summary": "双方将评估Valo全电动eVTOL的机场—市中心连接与混电版区域航线；Valo设计航程约160公里、巡航240公里/时，目标2029年获英国CAA与EASA认证。",
-      "published_at": "2026-12-17",
-      "source_name": "Morningstar/Business Wire",
-      "source_url": "https://www.morningstar.com/news/business-wire/20261217795647/vertical-aerospace-and-ita-airways-partner-on-electric-and-hybrid-electric-aviation-across-italy",
-      "why_it_matters": "MoU只是意向，价值在航司渠道背书；2029取证目标提示欧洲节奏更慢。",
-      "importance": 2,
-      "tags": [
-        "Vertical Aerospace",
-        "ITA航空",
-        "MoU"
-      ],
       "companies": [
-        "Vertical Aerospace",
-        "ITA航空"
+        "峰飞航空",
+        "沃飞长空",
+        "亿航智能",
+        "追梦空天"
       ],
-      "region": "意大利",
-      "background": false,
-      "follow_up_of": null
+      "follow_up_of": null,
+      "id": "2026-12-31-13",
+      "importance": 3,
+      "published_at": "2026-12-09",
+      "region": "中国",
+      "source_name": "工商时报",
+      "source_url": "https://www.ctee.com.tw/news/20261209700155-430804",
+      "summary": "工商时报12月9日报道，峰飞航空货运机V2000CG“凯瑞鸥”已取得型号合格证TC、生产许可证PC及单机适航证AC；沃飞长空等载人机型厂商瞄准2027年取得适航认证，并规划2027至2030年小规模试运营。报道同时指出，取证并不等同于盈利，空域、起降点和付费需求仍是运营考验。",
+      "tags": [
+        "适航三证",
+        "货运eVTOL",
+        "2027年取证"
+      ],
+      "title": "大陆eVTOL厂商瞄准2027年获批，货运机型先行取证",
+      "why_it_matters": "货运先行与载人取证时点将分化厂商商业化路径。"
     }
-  ]
+  ],
+  "schema_version": "1.1",
+  "tip": "民航全年量稳价平、白云机场破9000万；低空适航门槛趋硬，亿航在斯里兰卡取得境外首张eVTOL运营合格证。",
+  "title": "航空低空每日简报"
 }

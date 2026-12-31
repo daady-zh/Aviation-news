@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "background": false,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
+      "companies": [
+        "国盛证券",
+        "南方航空",
+        "中国国航",
+        "吉祥航空",
+        "中国东航"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-01",
+      "importance": 4,
+      "published_at": "2026-12-29",
+      "region": "中国",
+      "source_name": "GMT EIGHT",
+      "source_url": "https://gmteight.com/content/detail/468761",
+      "summary": "国盛证券研报称，11月沪深上市航司ASK同比降2.5%、RPK同比降1.2%，客座率同比升1.1个百分点，航空货运运价指数保持高增长。南航、国航、吉祥、东航国际航线ASK同比分别增10.4%、8.9%、6.6%和3.3%。",
+      "tags": [
+        "客座率",
+        "票价",
+        "国际航线",
+        "航空货运"
+      ],
+      "title": "11月上市航司客座率同比升1.1个百分点，裸票价同比转正",
+      "why_it_matters": "影响上市航司收入修复与春运票价预期"
+    },
+    {
+      "background": true,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
+      "companies": [
+        "中国商飞",
+        "浦银金融租赁",
+        "中银金租",
+        "华夏航空"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-02",
+      "importance": 4,
+      "published_at": "2026-12",
+      "region": "中国珠海",
+      "source_name": "雪球",
+      "source_url": "https://www.xueqiu.com/7627954218/421119618",
+      "summary": "第16届中国航展12月7日至10日专业日期间，中国商飞与6家客户签署250架国产商用飞机签约，其中210架为C919买卖与确认订单。40架C909中含10架确认订单和30架确认意向，不能全部视为确定订单。",
+      "tags": [
+        "C919",
+        "C909",
+        "珠海航展",
+        "飞机订单"
+      ],
+      "title": "珠海航展商飞签约250架国产商用飞机，含210架C919",
+      "why_it_matters": "订单与意向结构影响商飞产能交付节奏"
+    },
+    {
+      "background": false,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
+      "companies": [
+        "海南航空",
+        "北京首都国际机场"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-03",
+      "importance": 3,
+      "published_at": "2026-12-29",
+      "region": "中国北京—坦桑尼亚达累斯萨拉姆",
+      "source_name": "航空旅游网",
+      "source_url": "http://news.cnair.com/c/202612/147160.html",
+      "summary": "海南航空12月28日宣布，计划于2027年3月21日起开通北京首都—达累斯萨拉姆直飞往返航线，每周二、周日各一班。这是其继深圳—开罗之后计划开通的第二条非洲航线，尚未开始运营。",
+      "tags": [
+        "国际航线",
+        "非洲航线",
+        "海南航空"
+      ],
+      "title": "海南航空计划开通北京—达累斯萨拉姆直飞航线",
+      "why_it_matters": "为中坦经贸人文往来新增直达通道"
+    },
+    {
+      "background": false,
+      "category": "china_aviation",
+      "category_label": "国内航空板块",
+      "companies": [
+        "宜昌三峡机场",
+        "东方航空",
+        "南方航空",
+        "海南航空",
+        "深圳航空",
+        "九元航空"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-04",
+      "importance": 2,
+      "published_at": "2026-12-29",
+      "region": "湖北宜昌",
+      "source_name": "新浪财经",
+      "source_url": "https://finance.sina.cn/2026-12-29/detail-inkfuvvh5684524.d.html",
+      "summary": "宜昌三峡机场2027年春运第一批加班计划覆盖北京首都、上海浦东、广州、深圳等9个航点，涉及东航、南航、海航、深航等8家航空公司。各航线自2026年12月下旬至2027年2月分阶段加密或新增。",
+      "tags": [
+        "春运",
+        "机场",
+        "加班航班"
+      ],
+      "title": "宜昌三峡机场发布春运第一批加班计划，覆盖9个方向",
+      "why_it_matters": "提升宜昌春运返乡与出游运力供给"
+    },
+    {
+      "background": true,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [
+        "交通运输部"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-05",
+      "importance": 5,
+      "published_at": "2026-12-16",
+      "region": "中国",
+      "source_name": "chinaevtol.org",
+      "source_url": "https://www.chinaevtol.org/archives/1409",
+      "summary": "交通运输部12月16日集中公开五部规章，其中第23、25、26号令自2027年1月1日起施行，第24、27号令自2027年7月1日起施行。修订后的CCAR-135将9座及以下特殊类别航空器定期、不定期载客或载货飞行纳入小型商业运输运营审定。",
+      "tags": [
+        "通航新规",
+        "CCAR-135",
+        "eVTOL载客",
+        "运营审定"
+      ],
+      "title": "五部通航新规公布，eVTOL载客纳入CCAR-135",
+      "why_it_matters": "决定eVTOL取证后能否合规载客运营"
+    },
+    {
+      "background": false,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [
+        "峰飞航空",
+        "香港发展局",
+        "AECOM"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-06",
+      "importance": 4,
+      "published_at": "2026-12-29",
+      "region": "中国香港",
+      "source_name": "China Daily HK",
+      "source_url": "https://chinadailyhk.com/hk/article/644953",
+      "summary": "香港低空经济监管沙盒12月29日在大屿山梅窝演示两型重载无人航空器，其中峰飞V2000CG货运eVTOL全重2吨、载重400公斤，为沙盒中参与测试的最重机型。演示探索偏远及离岛地区建材、淤泥运输和跨境物流，属试验示范，尚未投入商业运营。",
+      "tags": [
+        "香港低空沙盒",
+        "V2000CG",
+        "货运eVTOL",
+        "跨境物流"
+      ],
+      "title": "香港低空沙盒演示两吨级货运eVTOL，峰飞V2000CG参与",
+      "why_it_matters": "为大湾区跨境低空物流提供实测场景"
+    },
+    {
+      "background": false,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [],
+      "follow_up_of": null,
+      "id": "2026-12-30-07",
+      "importance": 3,
+      "published_at": "2026-12-28",
+      "region": "中国",
+      "source_name": "ACLA",
+      "source_url": "https://www.acla.org.cn/info/01a2ba7bd8997eec889493ade2f77f5d",
+      "summary": "解读文章指出，新修订《民用航空法》已于今年7月1日施行，修订后共16章262条并新增“发展促进”专章。低空经济首次写入法律正文，相关条款涉及空域管理、发展促进、适航管理和安全保障。",
+      "tags": [
+        "民用航空法",
+        "低空经济入法",
+        "空域管理"
+      ],
+      "title": "新修订《民用航空法》解读：低空经济首次写入法律",
+      "why_it_matters": "为空域、适航与安全配套立法定框架"
+    },
+    {
+      "background": false,
+      "category": "low_altitude",
+      "category_label": "低空经济",
+      "companies": [],
+      "follow_up_of": null,
+      "id": "2026-12-30-08",
+      "importance": 3,
+      "published_at": "2026-12-29",
+      "region": "中国",
+      "source_name": "天镜",
+      "source_url": "https://tian-jing.cn/hangye/dikong-jingji",
+      "summary": "天镜汇总显示，低空经济行业近3年公开项目62498个，合同包中标金额合计42.7亿元，涉及采购单位1170家。12月29日最新公告涵盖无人机装调实训室招标、云和县低空飞行营地咨询采购和眉山洪雅通用机场项目中标等不同阶段事项。",
+      "tags": [
+        "政府采购",
+        "招标",
+        "无人机",
+        "通用机场"
+      ],
+      "title": "低空经济政府采购近3年中标金额合计42.7亿元",
+      "why_it_matters": "反映地方低空基建与培训采购需求"
+    },
+    {
+      "background": false,
+      "category": "global_evtol",
+      "category_label": "全球 eVTOL",
+      "companies": [
+        "Joby Aviation",
+        "Archer Aviation",
+        "美国联邦航空管理局"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-09",
+      "importance": 5,
+      "published_at": "2026-12-26",
+      "region": "美国",
+      "source_name": "CARC",
+      "source_url": "https://www.carc.com/news/air-taxis-pushed-to-2027-joby-archer-december-2026",
+      "summary": "Joby与Archer原计划2026年搭载付费乘客，现均将首次商业载客服务推迟至2027年，目前尚无eVTOL持有FAA型号合格证TC。报道称延误主要源于监管流程，FAA试点项目与型号检查核准TIA飞行时数相关。",
+      "tags": [
+        "FAA",
+        "型号合格证TC",
+        "商业载客",
+        "TIA"
+      ],
+      "title": "Joby与Archer载客空中出租车服务推迟至2027年",
+      "why_it_matters": "美国空中出租车商业化时间表再延后"
+    },
+    {
+      "background": true,
+      "category": "global_evtol",
+      "category_label": "全球 eVTOL",
+      "companies": [
+        "亿航智能",
+        "黑门基金"
+      ],
+      "follow_up_of": "2026-12-29-10",
+      "id": "2026-12-30-10",
+      "importance": 4,
+      "published_at": "2026-12-15",
+      "region": "中国",
+      "source_name": "与非网",
+      "source_url": "https://www.eefocus.com/article/2142172.html",
+      "summary": "亿航智能12月15日宣布，其中国运营主体亿航智能设备获得11.7亿元人民币股权投资，其中黑门基金领投7.7亿元，创始人胡华智和管理层出资4亿元。交易后上市公司对该主体的持股由100%降至60.07%，该融资不等同于新增订单或交付。",
+      "tags": [
+        "亿航智能",
+        "股权融资",
+        "EH216-S"
+      ],
+      "title": "亿航中国运营主体获11.7亿元股权投资",
+      "why_it_matters": "补充亿航运营主体资金并改变持股结构"
+    },
+    {
+      "background": true,
+      "category": "global_evtol",
+      "category_label": "全球 eVTOL",
+      "companies": [
+        "Eve Air Mobility",
+        "Embraer"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-11",
+      "importance": 3,
+      "published_at": "2026-12-22",
+      "region": "巴西",
+      "source_name": "ArabDrones",
+      "source_url": "https://arabdrones.com/en/news/eve-evtol-full-transition-wing-borne-flight/",
+      "summary": "Eve Air Mobility称，其工程样机在12月22日公布的第八次渐进试飞中达到85节并保持翼载飞行，完成由垂直起飞向机翼升力飞行的全转换。公司计划2027年在巴西组装6架符合性样机，目标2028年底取得型号合格证，尚未取证交付。",
+      "tags": [
+        "Eve",
+        "转换飞行",
+        "试飞",
+        "适航取证"
+      ],
+      "title": "Eve eVTOL工程样机完成全翼载转换飞行",
+      "why_it_matters": "验证Eve构型并推进2028年取证目标"
+    },
+    {
+      "background": true,
+      "category": "global_evtol",
+      "category_label": "全球 eVTOL",
+      "companies": [
+        "Archer Aviation",
+        "美国联邦航空管理局"
+      ],
+      "follow_up_of": null,
+      "id": "2026-12-30-12",
+      "importance": 3,
+      "published_at": "2026-11-09",
+      "region": "美国洛杉矶",
+      "source_name": "Terminair",
+      "source_url": "https://terminair.com/story/252786-archer-reports-third-quarter-results-after-faa-certificate",
+      "summary": "Archer于11月9日随三季度业绩宣布，Midnight获得FAA市场调查特殊适航证书，可在洛杉矶开展有人驾驶飞行。该证书不是FAA型号合格证TC，公司计划2027年开展载客飞行，尚不能据此商业载客。",
+      "tags": [
+        "Archer Midnight",
+        "特殊适航证书",
+        "FAA",
+        "有人驾驶试飞"
+      ],
+      "title": "Archer Midnight获FAA市场调查特殊适航证书",
+      "why_it_matters": "允许洛杉矶有人驾驶飞行，但尚不能载客"
+    }
+  ],
+  "schema_version": "1.1",
+  "tip": "国内航司11月客座率与票价改善、春运加班和非洲新航线推进；低空聚焦135部载客规则与政府采购；eVTOL美国载客推迟至2027年，取证仍是分水岭。",
+  "title": "航空低空每日简报"
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>航空低空每日简报</title>
+<style>
+  :root{--blue:#5366D6;--red:#DA493B;--ink:#1a1d26;--muted:#6b7280;--line:#e5e7eb;--bg:#f6f7fb}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--blue);color:#fff;padding:28px 20px 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  header .kicker{letter-spacing:.35em;font-size:12px;opacity:.85}
+  header h1{margin:6px 0 4px;font-size:30px} header h1 .red{color:#ffd9d4}
+  header .date{opacity:.9;font-size:14px}
+  .tip{background:#fff;border-left:4px solid var(--red);border-radius:8px;padding:14px 16px;margin:18px 0;line-height:1.7}
+  .tip b{color:var(--red)}
+  h2{font-size:18px;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--blue)}
+  .item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+  .item h3{margin:0 0 8px;font-size:16px;line-height:1.5}
+  .item h3 a{color:var(--ink);text-decoration:none} .item h3 a:hover{color:var(--blue)}
+  .num{color:var(--blue);font-weight:700;margin-right:6px}
+  .bg{color:var(--muted);font-size:13px}
+  .item p{margin:6px 0;line-height:1.75;font-size:15px}
+  .why{color:#374151} .meta{color:var(--muted);font-size:13px}
+  select{font-size:15px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:#fff}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:28px 16px;line-height:1.8}
+  footer a{color:var(--blue)}
+  .err{background:#fff3f2;border:1px solid #f3c2bc;border-radius:8px;padding:14px 16px;margin:18px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">NEWS TODAY</div>
+  <h1>航空低空<span class="red">每日简报</span></h1>
+  <div class="date" id="date">加载中…</div>
+</div></header>
+<main class="wrap">
+  <div style="margin-top:16px">往期：<select id="archive"></select></div>
+  <div id="app"></div>
+</main>
+<footer>
+  数据接口 <a href="data/latest.json">data/latest.json</a> ·
+  Markdown <a href="data/latest.md">data/latest.md</a> ·
+  eVTOL 取证跟踪 <a href="data/certification.md">data/certification.md</a><br>
+  摘要为自撰，标题链接至原文出处
+</footer>
+<script>
+const CATS=[["china_aviation","国内航空板块"],["low_altitude","低空经济"],["global_evtol","全球 eVTOL"]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function loadIssue(path){
+  const r=await fetch(path,{cache:"no-store"}); if(!r.ok) throw new Error(r.status);
+  const d=await r.json();
+  document.getElementById("date").textContent=d.date+" · 共 "+d.items.length+" 条";
+  let html=d.tip?`<div class="tip"><b>今日看点</b>　${esc(d.tip)}</div>`:"";
+  let n=0;
+  for(const [key,label] of CATS){
+    const items=d.items.filter(i=>i.category===key)
+      .sort((a,b)=>(b.importance||0)-(a.importance||0));
+    if(!items.length) continue;
+    html+=`<h2>${label}</h2>`;
+    for(const it of items){ n++;
+      html+=`<article class="item"><h3><span class="num">${n}.</span><a href="${esc(it.source_url)}" target="_blank" rel="noopener">${esc(it.title)}</a>${it.background?' <span class="bg">（背景）</span>':""}</h3>
+      <p>${esc(it.summary)}</p>
+      ${it.why_it_matters?`<p class="why">👉 ${esc(it.why_it_matters)}</p>`:""}
+      <p class="meta">${esc(it.source_name)} · ${esc(it.published_at)}</p></article>`;
+    }
+  }
+  document.getElementById("app").innerHTML=html;
+}
+(async()=>{
+  try{
+    const idx=await (await fetch("data/index.json",{cache:"no-store"})).json();
+    const sel=document.getElementById("archive");
+    const dates=(idx.issues||[]).map(i=>i.date||i);
+    sel.innerHTML=dates.map(d=>`<option value="${d}">${d}</option>`).join("");
+    sel.onchange=()=>{const [y,m,dd]=sel.value.split("-");loadIssue(`data/${y}/${m}/${dd}.json`);};
+    await loadIssue("data/latest.json");
+  }catch(e){
+    document.getElementById("app").innerHTML='<div class="err">数据加载失败，请稍后刷新。</div>';
+  }
+})();
+</script>
+</body>
+</html>
