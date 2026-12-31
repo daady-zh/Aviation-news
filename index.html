@@ -17,7 +17,7 @@
   h2{font-size:18px;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--blue)}
   .item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
   .item h3{margin:0 0 8px;font-size:16px;line-height:1.5}
-  .item h3 a{color:var(--ink);text-decoration:none} .item h3 a:hover{color:var(--blue)}
+  .item h3 a{color:var(--blue);text-decoration:none} .item h3 a:visited{color:#3d4fb8} .item h3 a:hover{text-decoration:underline}
   .num{color:var(--blue);font-weight:700;margin-right:6px}
   .bg{color:var(--muted);font-size:13px}
   .item p{margin:6px 0;line-height:1.75;font-size:15px}
@@ -37,6 +37,7 @@
 <main class="wrap">
   <div style="margin-top:16px">往期：<select id="archive"></select></div>
   <div id="app"></div>
+  <div id="cert"></div>
 </main>
 <footer>
   数据接口 <a href="data/latest.json">data/latest.json</a> ·
@@ -75,10 +76,28 @@ async function loadIssue(path){
     sel.innerHTML=dates.map(d=>`<option value="${d}">${d}</option>`).join("");
     sel.onchange=()=>{const [y,m,dd]=sel.value.split("-");loadIssue(`data/${y}/${m}/${dd}.json`);};
     await loadIssue("data/latest.json");
+    loadCert();
   }catch(e){
     document.getElementById("app").innerHTML='<div class="err">数据加载失败，请稍后刷新。</div>';
   }
 })();
+async function loadCert(){
+  try{
+    const r=await fetch("data/certification.json",{cache:"no-store"});
+    if(!r.ok) return;
+    const c=await r.json();
+    const rows=(c.aircraft||c.models||[]);
+    if(!rows.length) return;
+    let html='<h2>eVTOL 取证跟踪</h2>';
+    for(const a of rows){
+      const ms=(a.milestones||[]).map(m=>esc(m.date)+" "+esc(m.event)).join("；");
+      html+=`<article class="item"><h3>${esc(a.company||"")} ${esc(a.model||"")} <span class="bg">${esc(a.authority||"")}</span></h3>
+      ${ms?`<p>${ms}</p>`:""}
+      ${a.next_gate?`<p class="why">👉 下一关口：${esc(a.next_gate)}</p>`:""}</article>`;
+    }
+    document.getElementById("cert").innerHTML=html;
+  }catch(e){}
+}
 </script>
 </body>
 </html>
