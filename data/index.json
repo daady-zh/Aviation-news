@@ -1,7 +1,12 @@
 {
   "schema_version": "1.1",
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "issues": [
+    {
+      "date": "2027-01-02",
+      "item_count": 13,
+      "path": "data/2027/01/02.json"
+    },
     {
       "date": "2027-01-01",
       "item_count": 13,
